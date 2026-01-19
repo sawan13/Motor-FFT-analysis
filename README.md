@@ -54,8 +54,8 @@
 ## 🎬 Demo
 
 <div align="center">
-  <img src="assets/anomaly_detection_demo.gif" alt="Anomaly Detection Demo" width="800">
-  <p><em>Watch the autoencoder learn normal patterns and detect anomalies in real-time</em></p>
+  <img src="anomaly_comparison.png" alt="Anomaly Detection Results" width="700">
+  <p><em>Normal vs Anomalous Signal Reconstruction Comparison</em></p>
 </div>
 
 ---
@@ -77,29 +77,21 @@
 
 ## 🚀 Quick Start
 
-<div align="center">
-  <img src="assets/quick_start_flow.png" alt="Quick Start Flow" width="600">
-</div>
-
 ```bash
-# 1. Clone and setup environment
-git clone https://github.com/yourusername/autoencoder-anomaly-detection.git
-cd autoencoder-anomaly-detection
+# 1. Setup Python 3.11 environment with TensorFlow
+conda create -n tf_env python=3.11 -y
+conda activate tf_env
+pip install tensorflow numpy pandas matplotlib scikit-learn
 
-# 2. Create conda environment
-conda create -n anomaly_detection python=3.11 -y
-conda activate anomaly_detection
-
-# 3. Install dependencies
-pip install -r requirements.txt
-
-# 4. Run anomaly detection
+# 2. Run anomaly detection
 python autoencoder_anomaly.py
 ```
 
-<div align="center">
-  <img src="assets/output_preview.png" alt="Output Preview" width="700">
-</div>
+**Expected Output:**
+- `anomaly_detection_results.csv` - Detailed results with anomaly scores
+- `anomaly_comparison.png` - Normal vs anomalous signal comparison
+- `autoencoder_model.h5` - Trained model
+- `fft_scaler.pkl` - Feature scaler
 
 ---
 
@@ -197,20 +189,18 @@ First Set Files/HR.L61+GB01-N01_Faulty Data/,MEX_HR_HR-SENSORHF-cce4053b97.json,
 
 ### 📊 Visualization
 
-<div align="center">
-  <img src="assets/anomaly_comparison.png" alt="Anomaly Comparison Plot" width="700">
-  <p><em>Normal vs Anomalous Signal Reconstruction Comparison</em></p>
-</div>
+The script generates a comparison plot (`anomaly_comparison.png`) showing:
+- **Blue line**: Original normal signal reconstruction
+- **Orange line**: Original anomalous signal
+- **Green line**: Reconstructed anomalous signal
+
+This visualization helps understand how well the autoencoder reconstructs normal patterns versus anomalous ones.
 
 ---
 
 ## 🏗️ Architecture
 
 ### Neural Network Design
-
-<div align="center">
-  <img src="assets/autoencoder_architecture.png" alt="Autoencoder Architecture" width="600">
-</div>
 
 ```
 Input Layer (FFT Features)
@@ -249,10 +239,6 @@ Output Layer (Reconstructed Features)
 ```
 
 ### Algorithm Flow
-
-<div align="center">
-  <img src="assets/algorithm_flow.png" alt="Algorithm Flow" width="700">
-</div>
 
 1. **📥 Data Ingestion**: Load JSON sensor files
 2. **🔄 FFT Transformation**: Apply Hanning window and FFT
@@ -326,10 +312,6 @@ config = {
 
 ### Benchmark Results
 
-<div align="center">
-  <img src="assets/benchmark_results.png" alt="Benchmark Results" width="600">
-</div>
-
 | Dataset Size | Training Time | Detection Time | Memory Usage |
 |-------------|---------------|----------------|--------------|
 | 1K samples | 45s | 2s | 256MB |
@@ -338,9 +320,10 @@ config = {
 
 ### Real-time Processing
 
-<div align="center">
-  <img src="assets/realtime_processing.gif" alt="Real-time Processing" width="500">
-</div>
+The system is optimized for real-time anomaly detection with:
+- **Low latency**: Sub-second processing for individual files
+- **Scalable architecture**: Handles large datasets efficiently
+- **Memory efficient**: Minimal memory footprint during inference
 
 ---
 
@@ -382,7 +365,6 @@ pytest --cov=src/ --cov-report=html
 ```
 
 ---
-
 ## 📄 License
 
 <div align="center">
