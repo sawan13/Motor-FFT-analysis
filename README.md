@@ -46,6 +46,20 @@
         <p>Efficient processing of large datasets</p>
       </td>
     </tr>
+    <tr>
+      <td align="center">
+        <h4>🔍 Comparative Analysis</h4>
+        <p>Multi-domain signal comparison (time/frequency)</p>
+      </td>
+      <td align="center">
+        <h4>📊 Feature Extraction</h4>
+        <p>Statistical features and energy distribution</p>
+      </td>
+      <td align="center">
+        <h4>🎨 Advanced Plotting</h4>
+        <p>Comprehensive visualization suite</p>
+      </td>
+    </tr>
   </table>
 </div>
 
@@ -253,18 +267,22 @@ Output Layer (Reconstructed Features)
 
 ```
 🗂️ autoencoder-anomaly-detection/
-├── 📄 README.md                    # 📖 Comprehensive documentation
-├── 🐍 autoencoder_anomaly.py       # 🚀 Main detection script
-├── 🐍 fft_analysis.py             # 📊 FFT processing utilities
-├── 📋 requirements.txt            # 📦 Python dependencies
-├── 🗃️ assets/                     # 🖼️ Images and media
+├── 📄 README.md                           # 📖 Comprehensive documentation
+├── 🐍 autoencoder_anomaly.py              # 🚀 Main anomaly detection script
+├── 🐍 comparison_script.py                # 🔍 Sensor data comparison script
+├── 🐍 fft_analysis.py                    # 📊 FFT processing utilities
+├── 📋 requirements.txt                   # 📦 Python dependencies
+├── 📋 TODO.md                            # ✅ Task tracking
+├── 🗃️ assets/                            # 🖼️ Images and media
 │   ├── 📈 anomaly_comparison.png
 │   ├── 🎬 anomaly_detection_demo.gif
 │   └── 🏗️ autoencoder_architecture.png
-├── 📊 anomaly_detection_results.csv # 📋 Detection results
-├── 🧠 autoencoder_model.h5        # 🤖 Trained model
-├── ⚖️ fft_scaler.pkl              # 📏 Feature scaler
-└── 📁 First Set Files/            # 🗂️ Test data directory
+├── 📊 anomaly_detection_results.csv      # 📋 Anomaly detection results
+├── 📊 sensor_features_comparison.csv     # 📋 Feature comparison data
+├── 🧠 autoencoder_model.h5               # 🤖 Trained model
+├── ⚖️ fft_scaler.pkl                     # 📏 Feature scaler
+├── 📁 comparison_plots/                  # 📊 Comparison visualizations
+└── 📁 First Set Files/                   # 🗂️ Test data directory
     ├── 📁 561-VRM-GB1-301 _ Faulty Data/
     ├── 📁 HR.L61+GB01-N01_Faulty Data/
     └── 📁 MG.561+GB01-N01_Faulty Data/
